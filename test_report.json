@@ -1,0 +1,97 @@
+[
+  {
+    "name": "Page Title Check",
+    "status": "PASS",
+    "details": "Loveshoot — Shoot • Edit • Deliver (Shot on iPhone)"
+  },
+  {
+    "name": "Header & Logo Badge",
+    "status": "PASS",
+    "details": "Contains Loveshoot and tagline"
+  },
+  {
+    "name": "Hero Headline",
+    "status": "PASS",
+    "details": "Cinematic reels for car delivery, events & brands."
+  },
+  {
+    "name": "Services Cards Count",
+    "status": "PASS",
+    "details": "Rendered 3 service cards"
+  },
+  {
+    "name": "Packages Cards Count",
+    "status": "PASS",
+    "details": "Rendered 3 pricing tiers"
+  },
+  {
+    "name": "Responsive Mobile Layout (375px)",
+    "status": "PASS",
+    "details": "Rendered full mobile layout with touch buttons"
+  },
+  {
+    "name": "Form Required Field Validation",
+    "status": "PASS",
+    "details": "Triggered 5 required field errors (Service, Name, Phone, Date, Location)"
+  },
+  {
+    "name": "Indian Phone Number Validation",
+    "status": "PASS",
+    "details": "Enter a valid 10-digit Indian phone number (starts with 6-9)"
+  },
+  {
+    "name": "Booking Submission Feedback",
+    "status": "PASS",
+    "details": "Success banner with client name and status New"
+  },
+  {
+    "name": "LocalStorage Lead Persistence",
+    "status": "PASS",
+    "details": "Saved ID: enq-mwxr9u1q-m5v, Status: New"
+  },
+  {
+    "name": "Owner View (Demo) Notice",
+    "status": "PASS",
+    "details": "Includes \"Owner View (Demo)\" and \"Demonstration & Prototyping Mode Only\" notice"
+  },
+  {
+    "name": "4 Metric Stat Cards",
+    "status": "PASS",
+    "details": "Rendered 4 stat cards"
+  },
+  {
+    "name": "Live Enquiries Ordering",
+    "status": "PASS",
+    "details": "Top record is \"Arjun Vardhan\" (Newest lead appears at the top)"
+  },
+  {
+    "name": "Interactive Status Dropdown Update",
+    "status": "PASS",
+    "details": "Updated in localStorage to \"Contacted\""
+  },
+  {
+    "name": "Dashboard Category Filter (Cars)",
+    "status": "PASS",
+    "details": "4 records displayed under Cars category"
+  },
+  {
+    "name": "Dashboard Search Filter",
+    "status": "PASS",
+    "details": "Filtered correctly to 1 record for \"Arjun\""
+  },
+  {
+    "name": "Reset Data Confirmation Modal",
+    "status": "PASS",
+    "details": "Confirmation prompt displayed before wiping records"
+  },
+  {
+    "name": "Reset Demo Data Execution",
+    "status": "PASS",
+    "details": "Restored to 7 standard sample enquiries"
+  },
+  {
+    "name": "Dashboard Mobile Card Stacking",
+    "status": "PASS",
+    "details": "Cards rendered in responsive vertical layout without horizontal overflow"
+  }
+]
